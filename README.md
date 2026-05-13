@@ -14,7 +14,7 @@ Nagpal, G., Gupta, S., Chaudhary, K., Dhanda, S. K., Prakash, S., and Raghava, G
 
 https://doi.org/10.1038/srep12478
 
-This tool and dataset is also available on Zenodo at 
+This tool and dataset is also available on Zenodo at https://doi.org/10.5281/zenodo.20152629
 
 
 ## About the Research
